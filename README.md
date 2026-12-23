@@ -6,3 +6,4 @@ your order is cancelled
 sorry
 your ordered wishcare lipbalm
 thankyou
+delivered successfully
