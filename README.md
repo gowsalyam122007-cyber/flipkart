@@ -5,3 +5,4 @@ your order is delivered tomorrow
 your order is cancelled
 sorry
 your ordered wishcare lipbalm
+thankyou for ordering
