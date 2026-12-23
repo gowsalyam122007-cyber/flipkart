@@ -10,3 +10,4 @@ delivered successfully
 you ordered palm sunscreen
 thank you for ordering
 palm facewash
+lipgloss
